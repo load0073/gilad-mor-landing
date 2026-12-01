@@ -1,0 +1,106 @@
+{
+ "theme": "flat-motion-graphics",
+ "cuts": [
+  {
+   "id": "hook",
+   "source": "",
+   "type": "stat_card",
+   "in_seconds": 0,
+   "out_seconds": 4.5,
+   "stat": "‫סוד העננים‬",
+   "subtitle": "‫מה באמת מרחף מעל הראש שלנו?‬",
+   "accentColor": "#7DD3FC",
+   "backgroundColor": "#0B3A66"
+  },
+  {
+   "id": "coverage",
+   "source": "",
+   "type": "stat_card",
+   "in_seconds": 4.5,
+   "out_seconds": 10.06,
+   "stat": "67%",
+   "subtitle": "‫משטח כדור הארץ מכוסה בעננים בכל רגע נתון‬",
+   "accentColor": "#7DD3FC",
+   "backgroundColor": "#0B3A66"
+  },
+  {
+   "id": "weight",
+   "source": "",
+   "type": "stat_card",
+   "in_seconds": 10.06,
+   "out_seconds": 17.16,
+   "stat": "‫500 טון‬",
+   "subtitle": "‫המשקל של ענן קומולוס ממוצע‬",
+   "accentColor": "#FDE68A",
+   "backgroundColor": "#0B3A66"
+  },
+  {
+   "id": "altitude",
+   "source": "",
+   "type": "bar_chart",
+   "in_seconds": 17.16,
+   "out_seconds": 25.74,
+   "title": "‫גובה מרבי של שכבות העננים (ק\"מ)‬",
+   "chartData": [
+    {
+     "label": "‫נמוכים‬",
+     "value": 2
+    },
+    {
+     "label": "‫בינוניים‬",
+     "value": 7
+    },
+    {
+     "label": "‫גבוהים‬",
+     "value": 13
+    }
+   ],
+   "chartColors": [
+    "#7DD3FC",
+    "#A5B4FC",
+    "#F0ABFC"
+   ],
+   "showGrid": true,
+   "showValues": true,
+   "backgroundColor": "#0B3A66"
+  },
+  {
+   "id": "droplets",
+   "source": "",
+   "type": "stat_card",
+   "in_seconds": 25.74,
+   "out_seconds": 31.69,
+   "stat": "1,000,000",
+   "subtitle": "‫טיפות ענן זעירות מתאחדות כדי ליצור טיפת גשם אחת‬",
+   "accentColor": "#86EFAC",
+   "backgroundColor": "#0B3A66"
+  },
+  {
+   "id": "close",
+   "source": "",
+   "type": "text_card",
+   "in_seconds": 31.69,
+   "out_seconds": 36.07,
+   "text": "‫בפעם הבאה שתרימו את הראש — תסתכלו טוב.‬",
+   "color": "#F8FAFC",
+   "backgroundColor": "#0B3A66"
+  }
+ ],
+ "overlays": [
+  {
+   "type": "section_title",
+   "in_seconds": 17.46,
+   "out_seconds": 20.46,
+   "text": "‫שלוש קומות בשמיים‬",
+   "subtitle": "‫סטרטוס · אלטוסטרטוס · צירוס‬",
+   "accentColor": "#7DD3FC"
+  }
+ ],
+ "captions": [],
+ "audio": {
+  "narration": {
+   "src": "clouds/narration.wav",
+   "volume": 1
+  }
+ }
+}
