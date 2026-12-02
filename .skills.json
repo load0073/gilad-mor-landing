@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "replica-skill-replica-launch": {
+      "version": "1.0.0",
+      "installedAt": "2026-12-02T05:27:07.145Z",
+      "platform": "claude-code",
+      "contentHash": "8e2eecae3a9bd23d3dc1a2c54ed29cd217dc52f229c1737d48d79d4769127dee"
+    }
+  }
+}
