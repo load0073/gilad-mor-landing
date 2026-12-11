@@ -5,6 +5,7 @@
   'use strict';
 
   var STORAGE_KEY = 'gm-lang';
+  var CANONICAL = 'https://load0073.github.io/gilad-mor-landing/';
 
   var EN = {
     skip: 'Skip to main content',
@@ -19,7 +20,7 @@
     heroEyebrow: 'Israel · 15+ years of experience',
     heroName: 'Gilad Mor',
     heroTitle: 'Pre-Sales Engineer & Cyber Security Architect',
-    heroLead: 'Turning complex cyber security and cloud architectures into clear, measurable business value – from the first POC to full deployment.',
+    heroLead: 'Turning complex cyber security and cloud architectures into clear, measurable business value, from the first POC to full deployment.',
     ctaEmail: 'Email me',
     ctaLinkedIn: 'LinkedIn profile',
     newTab: '(opens in a new tab)',
@@ -30,7 +31,7 @@
     stat3: 'vulnerability reduction',
 
     aboutTitle: 'About',
-    aboutText: 'Results-driven Pre-Sales Engineer & Cyber Security Architect with over 15 years of experience designing, presenting and deploying enterprise-grade cyber security and cloud solutions. Trusted advisor to C-Level executives, leading high-impact POCs and complex B2B technical sales cycles. Expert in Modern SecOps (XDR/EDR, Threat Hunting, Incident Response) with deep hands-on public cloud security experience (Azure & AWS). Translates technical capabilities into clear, quantifiable business value.',
+    aboutText: 'Results-driven Pre-Sales Engineer & Cyber Security Architect with over 15 years of experience designing, presenting and deploying enterprise-grade cyber security and cloud solutions. Trusted advisor to C-level executives, leading high-impact POCs and complex B2B technical sales cycles. Expert in modern SecOps (XDR/EDR, Threat Hunting, Incident Response) with deep hands-on public cloud security experience (Azure & AWS).',
 
     skillsTitle: 'Core competencies',
     card1Title: 'Technical Sales & Pre-Sales',
@@ -39,7 +40,7 @@
       'Solution Architecture (HLD/LLD)',
       'POC Architecture & Execution',
       'RFP/RFI Response',
-      'C-Level Executive Presentations',
+      'C-level Executive Presentations',
       'Business-Driven Security'
     ],
     card2Title: 'SecOps & Endpoint Security',
@@ -65,7 +66,7 @@
     job1Date: 'Sep 2025 – Present',
     job1Points: [
       'Leads enterprise cyber security and infrastructure projects end-to-end.',
-      'Senior technical advisor to executives and enterprise clients, including risk analyses.',
+      'Senior technical advisor to executives and enterprise clients, including risk assessments.',
       'Directs Incident Response operations.',
       'Manages and mentors a technical team.'
     ],
@@ -77,43 +78,43 @@
       'Enterprise hardening policies, playbooks and LLDs.',
       'F5 BIG-IP (LTM, APM, ASM) with custom iRules.'
     ],
-    job3Role: 'System & Senior Cyber Security Engineer',
+    job3Role: 'Senior Systems & Cyber Security Engineer',
     job3Points: [
       'Led Managed XDR deployment and tuning.',
       'Implemented security protocols across 5,000+ devices, reducing vulnerabilities by 90%.',
-      'Central SIEM/SOC integration.',
+      'Integration with a central SIEM/SOC.',
       'Automated attack simulation (Pentera) and Check Point firewall upgrades.'
     ],
-    job4Role: 'System & Cloud Product Presales Engineer',
+    job4Role: 'Systems & Cloud Pre-Sales Engineer',
     job4Points: [
       'Led the Cloud Pre-Sales domain.',
       'C-level technical liaison presenting multi-cloud and security architectures, consistently meeting sales targets.',
       'Scoped and ran POCs.',
-      'XDR and Okta IAM/IDP across AWS & Azure.'
+      'Deployed XDR and Okta IAM/IdP across AWS & Azure.'
     ],
-    job5Role: 'Cloud Architect and Presales Specialist',
+    job5Role: 'Cloud Architect & Pre-Sales Specialist',
     job5Points: [
       'Compliant network & security architectures on Azure (IaaS/PaaS/SaaS).',
       'On-site demos and technical deep-dives.',
       'Positioned NGFW and security suites under regulatory constraints.',
       'Cloud migrations and DR planning.'
     ],
-    job6Role: 'Senior System & Infrastructure Engineer',
+    job6Role: 'Senior Systems & Infrastructure Engineer',
     job6Points: [
       'HLD/LLD for complex rollouts, POCs and FortiGate NGFW.'
     ],
-    job7Role: 'Senior System & Infrastructure Engineer',
+    job7Role: 'Senior Systems & Infrastructure Engineer',
     job7Points: [
       'Classified system integrations and HLD/LLD blueprints under strict security controls.'
     ],
-    job8Role: 'Presales & Technical Specialist',
+    job8Role: 'Technical & Pre-Sales Specialist',
     job8Points: [
       'Integration and on-site pre-sales for data communications and enterprise security (Cisco, Check Point, Fortinet).'
     ],
 
     certsTitle: 'Certifications & education',
     certsSub: 'Professional certifications',
-    certCiso: 'CISO (Security Manager)',
+    certCiso: 'CISO (Information Security Manager)',
     eduSub: 'Education',
     eduDegree: 'B.A. Marketing and Communication',
     eduSchool: 'The Open University of Israel',
@@ -138,13 +139,15 @@
   var META = {
     he: {
       title: 'גלעד מור | מהנדס פרה-סייל וארכיטקט אבטחת סייבר',
-      toggleLabel: 'Switch to English',
+      toggleLabel: 'EN – Switch to English',
+      toggleTitle: 'Switch to English',
       toggleText: 'EN',
       toggleLang: 'en'
     },
     en: {
       title: 'Gilad Mor | Pre-Sales Engineer & Cyber Security Architect',
-      toggleLabel: 'החלפה לעברית',
+      toggleLabel: 'עב – החלפה לעברית',
+      toggleTitle: 'החלפה לעברית',
       toggleText: 'עב',
       toggleLang: 'he'
     }
@@ -208,6 +211,8 @@
     root.setAttribute('lang', lang);
     root.setAttribute('dir', lang === 'he' ? 'rtl' : 'ltr');
     document.title = META[lang].title;
+    var canonical = document.getElementById('canonical');
+    if (canonical) canonical.href = CANONICAL + (lang === 'en' ? '?lang=en' : '');
 
     Array.prototype.forEach.call(textEls, function (el) {
       var v = dict[el.getAttribute('data-i18n')];
@@ -224,7 +229,7 @@
 
     if (toggle) {
       toggle.setAttribute('aria-label', META[lang].toggleLabel);
-      toggle.setAttribute('title', META[lang].toggleLabel);
+      toggle.setAttribute('title', META[lang].toggleTitle);
       if (toggleLabel) {
         toggleLabel.textContent = META[lang].toggleText;
         toggleLabel.setAttribute('lang', META[lang].toggleLang);
@@ -242,6 +247,15 @@
       save(current);
     });
   }
+
+  // Email address is assembled here so it is not sitting in the HTML for scrapers.
+  var MAIL = ['load007', 'gmail.com'].join('@');
+  Array.prototype.forEach.call(document.querySelectorAll('.js-mail'), function (el) {
+    el.href = 'mailto:' + MAIL;
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.js-mail-text'), function (el) {
+    el.textContent = MAIL;
+  });
 
   var year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());

@@ -2,16 +2,23 @@
 <html lang="he" dir="rtl">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>גלעד מור | מהנדס פרה-סייל וארכיטקט אבטחת סייבר</title>
-  <meta name="description" content="גלעד מור – מהנדס פרה-סייל וארכיטקט אבטחת סייבר עם יותר מ-15 שנות ניסיון ב-SecOps, XDR/EDR ואבטחת ענן (Azure ו-AWS). Gilad Mor – Pre-Sales Engineer &amp; Cyber Security Architect, Israel.">
+  <meta name="description" content="גלעד מור – מהנדס פרה-סייל וארכיטקט אבטחת סייבר, יותר מ-15 שנות ניסיון ב-SecOps, XDR/EDR ואבטחת ענן (Azure, AWS).">
   <meta name="author" content="Gilad Mor">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#0a1324" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f4f8fb" media="(prefers-color-scheme: light)">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
+  <link rel="canonical" href="https://load0073.github.io/gilad-mor-landing/" id="canonical">
+  <link rel="alternate" hreflang="he" href="https://load0073.github.io/gilad-mor-landing/">
+  <link rel="alternate" hreflang="en" href="https://load0073.github.io/gilad-mor-landing/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://load0073.github.io/gilad-mor-landing/">
+
   <!-- Open Graph -->
+  <meta property="og:url" content="https://load0073.github.io/gilad-mor-landing/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Gilad Mor | Pre-Sales Engineer &amp; Cyber Security Architect">
   <meta property="og:description" content="15+ years designing, presenting and deploying enterprise-grade cyber security and cloud solutions. Modern SecOps (XDR/EDR, Threat Hunting, Incident Response), Azure &amp; AWS security. Israel.">
@@ -26,21 +33,17 @@
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z' fill='%230a1324' stroke='%232dd4bf' stroke-width='4'/%3E%3Ctext x='32' y='40' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='%232dd4bf'%3EGM%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
-
-  <script>
-    /* Apply the saved language before first paint to avoid a direction flash. */
-    (function () {
-      var lang = null;
-      try {
-        var q = new URLSearchParams(window.location.search).get('lang');
-        lang = (q === 'en' || q === 'he') ? q : window.localStorage.getItem('gm-lang');
-      } catch (e) { lang = null; }
-      if (lang === 'en') {
-        document.documentElement.setAttribute('lang', 'en');
-        document.documentElement.setAttribute('dir', 'ltr');
-      }
-    })();
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Gilad Mor","alternateName":"גלעד מור",
+   "jobTitle":"Pre-Sales Engineer & Cyber Security Architect","url":"https://load0073.github.io/gilad-mor-landing/",
+   "sameAs":["https://www.linkedin.com/in/gilad-mor-b3ab32202"],
+   "worksFor":{"@type":"Organization","name":"MatchPointIT"},
+   "alumniOf":{"@type":"CollegeOrUniversity","name":"The Open University of Israel"},
+   "address":{"@type":"PostalAddress","addressCountry":"IL"},"knowsLanguage":["he","en"],
+   "knowsAbout":["XDR/EDR","Threat Hunting","Incident Response","SIEM/SOC","Azure security","AWS security","CSPM","Okta","Entra ID"]}
   </script>
+
+  <script src="lang-init.js"></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -48,7 +51,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Gilad Mor">
+      <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true">GM</span>
         <span class="brand-name" data-i18n="brand">גלעד מור</span>
       </a>
@@ -58,11 +61,11 @@
           <li><a href="#skills" data-i18n="navSkills">תחומי מומחיות</a></li>
           <li><a href="#experience" data-i18n="navExperience">ניסיון</a></li>
           <li><a href="#certs" data-i18n="navCerts">הסמכות</a></li>
-          <li><a href="#contact" data-i18n="navContact">צור קשר</a></li>
+          <li><a href="#contact" data-i18n="navContact">יצירת קשר</a></li>
         </ul>
       </nav>
       <button type="button" class="lang-toggle" id="lang-toggle"
-              aria-label="Switch to English" title="Switch to English">
+              aria-label="EN – Switch to English" title="Switch to English">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
         <span class="lang-toggle-label" lang="en">EN</span>
       </button>
@@ -75,12 +78,12 @@
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="heroEyebrow">ישראל · 15+ שנות ניסיון</span></p>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="heroEyebrow">ישראל · יותר מ-15 שנות ניסיון</span></p>
           <h1 id="hero-name" data-i18n="heroName">גלעד מור</h1>
           <p class="hero-title" data-i18n="heroTitle">מהנדס פרה-סייל וארכיטקט אבטחת סייבר</p>
-          <p class="hero-lead" data-i18n="heroLead">הופך ארכיטקטורות סייבר וענן מורכבות לערך עסקי ברור ומדיד – מה-POC הראשון ועד להטמעה מלאה.</p>
+          <p class="hero-lead" data-i18n="heroLead">מתרגם ארכיטקטורות סייבר וענן מורכבות לערך עסקי ברור ומדיד, מה-POC הראשון ועד להטמעה מלאה.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="mailto:load007@gmail.com">
+            <a class="btn btn-primary js-mail" href="#contact">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               <span data-i18n="ctaEmail">שלחו לי מייל</span>
             </a>
@@ -121,7 +124,7 @@
       <div class="container narrow">
         <p class="section-kicker" lang="en" dir="ltr">01 / about</p>
         <h2 id="about-title" data-i18n="aboutTitle">אודות</h2>
-        <p class="about-text" data-i18n="aboutText">מהנדס פרה-סייל וארכיטקט אבטחת סייבר ממוקד תוצאות, עם יותר מ-15 שנות ניסיון בתכנון, הצגה והטמעה של פתרונות סייבר וענן ברמה ארגונית. יועץ אמין להנהלות בכירות (C-Level), מוביל POCs עתירי השפעה ומחזורי מכירה טכניים מורכבים בעולם ה-B2B. מומחה ב-SecOps מודרני (XDR/EDR, Threat Hunting, Incident Response) עם ניסיון מעשי מעמיק באבטחת ענן ציבורי (Azure ו-AWS). מתרגם יכולות טכנולוגיות לערך עסקי ברור ומדיד.</p>
+        <p class="about-text" data-i18n="aboutText">מהנדס פרה-סייל וארכיטקט אבטחת סייבר ממוקד תוצאות, עם יותר מ-15 שנות ניסיון בתכנון, הצגה והטמעה של פתרונות סייבר וענן ברמה ארגונית. יועץ מהימן להנהלות בכירות (C-Level), מוביל POCs משמעותיים ומחזורי מכירה טכניים מורכבים בעולם ה-B2B. מומחה ב-SecOps מודרני (XDR/EDR, Threat Hunting, Incident Response) עם ניסיון מעשי מעמיק באבטחת ענן ציבורי (Azure ו-AWS).</p>
       </div>
     </section>
 
@@ -142,7 +145,7 @@
               <li>תכנון והובלת POC</li>
               <li>מענה ל-RFP/RFI</li>
               <li>מצגות להנהלה בכירה (C-Level)</li>
-              <li>אבטחה מונחית עסקית</li>
+              <li>אבטחה מוכוונת עסק</li>
             </ul>
           </article>
           <article class="card">
@@ -185,19 +188,19 @@
           <li class="tl-item tl-current">
             <div class="tl-head">
               <h3 data-i18n="job1Role">מנהל אבטחת מידע</h3>
-              <p class="tl-meta"><span class="tl-company">MatchPointIT</span><span class="tl-date" data-i18n="job1Date">ספטמבר 2025 – היום</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">MatchPointIT</span><span class="tl-date" data-i18n="job1Date">ספטמבר 2025 – היום</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job1Points">
-              <li>מוביל פרויקטי סייבר ותשתיות ארגוניים מקצה לקצה.</li>
-              <li>יועץ טכני בכיר להנהלות וללקוחות אנטרפרייז, כולל ביצוע ניתוחי סיכונים.</li>
-              <li>מנהל את פעילות התגובה לאירועי סייבר (Incident Response).</li>
-              <li>מנהל ומנטור צוות טכני.</li>
+              <li>הובלת פרויקטי סייבר ותשתיות ארגוניים מקצה לקצה.</li>
+              <li>ייעוץ טכני בכיר להנהלות וללקוחות ארגוניים גדולים, כולל ניתוחי סיכונים.</li>
+              <li>ניהול פעילות התגובה לאירועי סייבר (Incident Response).</li>
+              <li>ניהול וחניכה של צוות טכני.</li>
             </ul>
           </li>
           <li class="tl-item">
             <div class="tl-head">
               <h3 data-i18n="job2Role">מהנדס אבטחת סייבר</h3>
-              <p class="tl-meta"><span class="tl-company">Sqlink</span><span class="tl-date">2025 – 2026</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">Sqlink</span><span class="tl-date">2025 – 2026</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job2Points">
               <li>הטמעת CrowdStrike EDR בכלל נקודות הקצה בארגון.</li>
@@ -209,32 +212,32 @@
           </li>
           <li class="tl-item">
             <div class="tl-head">
-              <h3 data-i18n="job3Role">מהנדס מערכות ומהנדס אבטחת סייבר בכיר</h3>
-              <p class="tl-meta"><span class="tl-company">Jafora Tabori</span><span class="tl-date">2023 – 2025</span></p>
+              <h3 data-i18n="job3Role">מהנדס מערכות ואבטחת סייבר בכיר</h3>
+              <p class="tl-meta"><span class="tl-company" lang="en">Jafora Tabori</span><span class="tl-date">2023 – 2025</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job3Points">
-              <li>הוביל את ההטמעה והכיוונון של פתרון Managed XDR.</li>
-              <li>יישם פרוטוקולי אבטחה על פני יותר מ-5,000 מכשירים והפחית פגיעויות ב-90%.</li>
-              <li>אינטגרציה מרכזית ל-SIEM/SOC.</li>
+              <li>הובלת ההטמעה והכיוונון של פתרון Managed XDR.</li>
+              <li>יישום בקרות אבטחה ביותר מ-5,000 מכשירים והפחתת פגיעויות ב-90%.</li>
+              <li>חיבור הסביבה ל-SIEM/SOC מרכזי.</li>
               <li>סימולציית תקיפות אוטומטית (Pentera) ושדרוגי חומות אש של Check Point.</li>
             </ul>
           </li>
           <li class="tl-item">
             <div class="tl-head">
               <h3 data-i18n="job4Role">מהנדס פרה-סייל למוצרי מערכות וענן</h3>
-              <p class="tl-meta"><span class="tl-company">Multipoint</span><span class="tl-date">2021 – 2023</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">Multipoint</span><span class="tl-date">2021 – 2023</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job4Points">
-              <li>הוביל את תחום הפרה-סייל לענן.</li>
-              <li>איש הקשר הטכני מול הנהלות C-Level – הציג ארכיטקטורות מולטי-קלאוד ואבטחה ועמד באופן עקבי ביעדי המכירות.</li>
-              <li>אפיין והוביל POCs.</li>
-              <li>XDR ו-Okta IAM/IDP בסביבות AWS ו-Azure.</li>
+              <li>הובלת תחום הפרה-סייל לענן.</li>
+              <li>איש הקשר הטכני מול הנהלות בכירות (C-Level): הצגת ארכיטקטורות מולטי-קלאוד ואבטחה ועמידה עקבית ביעדי המכירות.</li>
+              <li>אפיון והובלה של POCs.</li>
+              <li>הטמעת XDR ו-Okta IAM/IdP בסביבות AWS ו-Azure.</li>
             </ul>
           </li>
           <li class="tl-item">
             <div class="tl-head">
               <h3 data-i18n="job5Role">ארכיטקט ענן ומומחה פרה-סייל</h3>
-              <p class="tl-meta"><span class="tl-company">Avnet Data Security</span><span class="tl-date">2020 – 2021</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">Avnet Data Security</span><span class="tl-date">2020 – 2021</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job5Points">
               <li>תכנון ארכיטקטורות רשת ואבטחה תואמות רגולציה ב-Azure (IaaS/PaaS/SaaS).</li>
@@ -246,7 +249,7 @@
           <li class="tl-item">
             <div class="tl-head">
               <h3 data-i18n="job6Role">מהנדס מערכות ותשתיות בכיר</h3>
-              <p class="tl-meta"><span class="tl-company">Renuar</span><span class="tl-date">2019 – 2020</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">Renuar</span><span class="tl-date">2019 – 2020</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job6Points">
               <li>מסמכי HLD/LLD לפריסות מורכבות, POCs ו-FortiGate NGFW.</li>
@@ -255,7 +258,7 @@
           <li class="tl-item">
             <div class="tl-head">
               <h3 data-i18n="job7Role">מהנדס מערכות ותשתיות בכיר</h3>
-              <p class="tl-meta"><span class="tl-company">El Al Security Division</span><span class="tl-date">2015 – 2019</span></p>
+              <p class="tl-meta"><span class="tl-company" lang="en">El Al Security Division</span><span class="tl-date">2015 – 2019</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job7Points">
               <li>אינטגרציה של מערכות מסווגות ותכנון HLD/LLD תחת בקרות אבטחה מחמירות.</li>
@@ -263,8 +266,8 @@
           </li>
           <li class="tl-item">
             <div class="tl-head">
-              <h3 data-i18n="job8Role">מומחה פרה-סייל וטכני</h3>
-              <p class="tl-meta"><span class="tl-company">Cellcom Israel (Netvision)</span><span class="tl-date">2010 – 2014</span></p>
+              <h3 data-i18n="job8Role">מומחה טכני ופרה-סייל</h3>
+              <p class="tl-meta"><span class="tl-company" lang="en">Cellcom Israel (Netvision)</span><span class="tl-date">2010 – 2014</span></p>
             </div>
             <ul class="tl-points" data-i18n-html="job8Points">
               <li>אינטגרציה ופרה-סייל באתר הלקוח בתחומי תקשורת נתונים ואבטחה ארגונית (Cisco, Check Point, Fortinet).</li>
@@ -294,7 +297,7 @@
           <div class="panel">
             <h3 data-i18n="eduSub">השכלה</h3>
             <div class="edu">
-              <p class="edu-degree" data-i18n="eduDegree">תואר ראשון (B.A.) בשיווק ותקשורת</p>
+              <p class="edu-degree" data-i18n="eduDegree">תואר ראשון (B.A) בשיווק ותקשורת</p>
               <p class="edu-school" data-i18n="eduSchool">האוניברסיטה הפתוחה</p>
               <p class="edu-date">2008 – 2011</p>
             </div>
@@ -312,12 +315,12 @@
           <li class="lang-item">
             <span class="lang-name" data-i18n="langHe">עברית</span>
             <span class="lang-level" data-i18n="langHeLevel">שפת אם</span>
-            <span class="meter" aria-hidden="true"><span style="--w:100%"></span></span>
+            <span class="meter" aria-hidden="true"><span class="w-100"></span></span>
           </li>
           <li class="lang-item">
             <span class="lang-name" data-i18n="langEn">אנגלית</span>
             <span class="lang-level" data-i18n="langEnLevel">רמה מקצועית (טכנית ועסקית)</span>
-            <span class="meter" aria-hidden="true"><span style="--w:85%"></span></span>
+            <span class="meter" aria-hidden="true"><span class="w-85"></span></span>
           </li>
         </ul>
       </div>
@@ -331,10 +334,10 @@
         <p class="contact-lead" data-i18n="contactLead">מחפשים שותף טכני לפרויקט אבטחה, ל-POC או לארכיטקטורת ענן? אשמח לשמוע מכם.</p>
         <ul class="contact-list">
           <li>
-            <a class="contact-card" href="mailto:load007@gmail.com">
+            <a class="contact-card js-mail" href="#contact">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
               <span class="contact-label" data-i18n="contactEmail">אימייל</span>
-              <span class="contact-value" dir="ltr" lang="en">load007@gmail.com</span>
+              <span class="contact-value js-mail-text" dir="ltr" lang="en">load007 [at] gmail.com</span>
             </a>
           </li>
           <li>
