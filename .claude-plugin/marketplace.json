@@ -1,0 +1,16 @@
+{
+  "name": "gilad-mor-plugins",
+  "owner": {
+    "name": "Gilad Mor"
+  },
+  "metadata": {
+    "description": "Gilad Mor's Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "remote-ops",
+      "source": "./plugins/remote-ops",
+      "description": "Starter plugin for Claude Code remote (cloud) session workflows."
+    }
+  ]
+}

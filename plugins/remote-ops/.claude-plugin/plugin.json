@@ -1,0 +1,6 @@
+{
+  "name": "remote-ops",
+  "version": "0.1.0",
+  "description": "Starter plugin for Claude Code remote (cloud) session workflows.",
+  "author": { "name": "Gilad Mor" }
+}
